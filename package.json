@@ -1,0 +1,42 @@
+{
+  "name": "git-forecast",
+  "version": "0.1.0",
+  "description": "A weather forecast for merge conflicts. See which branches and worktrees will collide before you merge them.",
+  "type": "module",
+  "bin": {
+    "git-forecast": "bin/git-forecast.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "README.zh-TW.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "git",
+    "merge",
+    "conflict",
+    "worktree",
+    "branch",
+    "weather",
+    "cli",
+    "ai-agents",
+    "parallel"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/afortunadofu-bot/git-forecast.git"
+  },
+  "homepage": "https://github.com/afortunadofu-bot/git-forecast#readme",
+  "bugs": {
+    "url": "https://github.com/afortunadofu-bot/git-forecast/issues"
+  }
+}
